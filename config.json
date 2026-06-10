@@ -1,11 +1,17 @@
 {
-  "app": {
-    "name": "FinalExamApp",
-    "version": "0.1.0",
-    "port": 3000
-  },
-  "logging": {
-    "level": "info",
-    "format": "json"
-  }
+    "app":  {
+                "name":  "FinalExamApp",
+                "version":  "0.1.0",
+                "port":  3000
+            },
+    "logging":  {
+                    "level":  "info",
+                    "format":  "json"
+                },
+    "ui":  {
+               "theme":  "light",
+               "defaultLanguage":  "en",
+               "maxWidgets":  12,
+               "animationsEnabled":  true
+           }
 }
