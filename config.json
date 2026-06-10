@@ -19,5 +19,11 @@
                "defaultLanguage":  "en",
                "maxWidgets":  12,
                "animationsEnabled":  true
-           }
+           },
+    "auth":  {
+                 "jwtSecret":  "env:JWT_SECRET",
+                 "tokenExpiry":  "1h",
+                 "saltRounds":  10,
+                 "maxLoginAttempts":  5
+             }
 }
