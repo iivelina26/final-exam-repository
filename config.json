@@ -13,5 +13,11 @@
                      "port":  5432,
                      "name":  "finalexamdb",
                      "poolSize":  10
-                 }
+                 },
+    "ui":  {
+               "theme":  "light",
+               "defaultLanguage":  "en",
+               "maxWidgets":  12,
+               "animationsEnabled":  true
+           }
 }
